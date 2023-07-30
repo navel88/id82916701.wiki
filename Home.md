@@ -1,2 +1,1 @@
-[http://ok.ru/profile/510425908958](http://ok.ru/profile/510425908958)
-http://ok.ru/profile/510425908958
+https://pp.userapi.com/c10106/u82916701/a_d4d77d1d.jpg
